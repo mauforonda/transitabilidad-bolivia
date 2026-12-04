@@ -16,22 +16,22 @@ En este readme, un **conflicto** es un evento con el estado "no transitable por 
 
 <!-- cobertura:inicio -->
 
-Cifras al 2 de diciembre de 2026. Se actualizan en cada corrida.
+Cifras al 4 de diciembre de 2026. Se actualizan en cada corrida.
 
 | Dato | Valor |
 |---|---|
 | Inicio de la serie | 15 de agosto de 2020 |
-| Filas | 43 039 |
+| Filas | 43 064 |
 
 Filas por estado:
 
 | Estado | Filas |
 |---|---|
-| Transitable con desvíos | 12 409 |
-| No transitable por conflictos sociales | 11 102 |
-| Transitable con precaución | 9 397 |
-| Restricción vehicular | 5 820 |
-| No transitable, tráfico cerrado | 2 647 |
+| Transitable con desvíos | 12 410 |
+| No transitable por conflictos sociales | 11 108 |
+| Transitable con precaución | 9 412 |
+| Restricción vehicular | 5 822 |
+| No transitable, tráfico cerrado | 2 648 |
 | Restricción vehicular especial | 1 500 |
 | Obstrucción por trabajos de limpieza | 164 |
 
@@ -39,8 +39,8 @@ Conflictos:
 
 | Dato | Valor |
 |---|---|
-| Filas de conflicto | 11 102 |
-| Episodios de conflicto | 2 614 |
+| Filas de conflicto | 11 108 |
+| Episodios de conflicto | 2 617 |
 | Días con al menos un episodio activo | 53 % |
 | Máximo de episodios activos al mismo tiempo | 97 (1 de agosto de 2024) |
 
@@ -62,9 +62,9 @@ Episodios de conflicto por año en que empiezan:
 | 2023 | 457 |
 | 2024 | 469 |
 | 2025 | 262 |
-| 2026 | 527 |
+| 2026 | 530 |
 
-El año 2020 cuenta desde agosto y el año 2026 cuenta hasta el 2 de diciembre. El mes con más episodios nuevos es mayo de 2026 (252).
+El año 2020 cuenta desde agosto y el año 2026 cuenta hasta el 4 de diciembre. El mes con más episodios nuevos es mayo de 2026 (252).
 
 <!-- cobertura:fin -->
 
