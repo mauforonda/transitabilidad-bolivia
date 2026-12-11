@@ -21,16 +21,16 @@ Cifras al 10 de diciembre de 2026. Se actualizan en cada corrida.
 | Dato | Valor |
 |---|---|
 | Inicio de la serie | 15 de agosto de 2020 |
-| Filas | 43 193 |
+| Filas | 43 214 |
 
 Filas por estado:
 
 | Estado | Filas |
 |---|---|
-| Transitable con desvíos | 12 415 |
-| No transitable por conflictos sociales | 11 134 |
-| Transitable con precaución | 9 493 |
-| Restricción vehicular | 5 837 |
+| Transitable con desvíos | 12 416 |
+| No transitable por conflictos sociales | 11 139 |
+| Transitable con precaución | 9 505 |
+| Restricción vehicular | 5 840 |
 | No transitable, tráfico cerrado | 2 650 |
 | Restricción vehicular especial | 1 500 |
 | Obstrucción por trabajos de limpieza | 164 |
@@ -39,7 +39,7 @@ Conflictos:
 
 | Dato | Valor |
 |---|---|
-| Filas de conflicto | 11 134 |
+| Filas de conflicto | 11 139 |
 | Episodios de conflicto | 2 624 |
 | Días con al menos un episodio activo | 53 % |
 | Máximo de episodios activos al mismo tiempo | 97 (1 de agosto de 2024) |
