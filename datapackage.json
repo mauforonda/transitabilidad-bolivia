@@ -179,9 +179,9 @@
           "longitud"
         ]
       },
-      "bytes": 16644575,
-      "hash": "sha256:67f5e4f5b749d681560ebef8145f9b77dbb6b0704445773f7156eb53181022db",
-      "rows": 43399
+      "bytes": 16647221,
+      "hash": "sha256:a5072562881d0f62eb36be793fa77ccb5c7e0c8387b675c6b4951728d750ec28",
+      "rows": 43407
     }
   ],
   "advertencias": [
@@ -291,32 +291,32 @@
   "cifras_citadas_al": "2026-11-17",
   "updated": "2026-12-20",
   "cobertura": {
-    "filas": 43399,
-    "filas_abiertas": 16,
+    "filas": 43407,
+    "filas_abiertas": 15,
     "filas_por_estado": {
-      "b - transitable con precaución": 9641,
-      "c - transitable con desvios": 12425,
+      "b - transitable con precaución": 9647,
+      "c - transitable con desvios": 12426,
       "d - no transitable, trafico cerrado": 2655,
       "e - no transitable por conflictos sociales": 11143,
-      "g - restriccion vehicular": 5871,
+      "g - restriccion vehicular": 5872,
       "h - restriccion vehicular, especial": 1500,
       "i - obstruccion por trabajos de limpieza": 164
     },
     "rangos": {
       "fecha_consulta": {
         "desde": "2020-08-15",
-        "hasta": "2026-12-19",
-        "filas_con_dato": 43399
+        "hasta": "2026-12-20",
+        "filas_con_dato": 43407
       },
       "fecha_reporte": {
         "desde": "2020-08-13",
-        "hasta": "2026-12-19",
-        "filas_con_dato": 43399
+        "hasta": "2026-12-20",
+        "filas_con_dato": 43407
       },
       "fecha_fin": {
         "desde": "2020-08-16",
-        "hasta": "2026-12-19",
-        "filas_con_dato": 43383
+        "hasta": "2026-12-20",
+        "filas_con_dato": 43392
       }
     }
   }
