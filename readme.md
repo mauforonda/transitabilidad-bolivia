@@ -21,16 +21,16 @@ Cifras al 21 de diciembre de 2026. Se actualizan en cada corrida.
 | Dato | Valor |
 |---|---|
 | Inicio de la serie | 15 de agosto de 2020 |
-| Filas | 43 418 |
+| Filas | 43 433 |
 
 Filas por estado:
 
 | Estado | Filas |
 |---|---|
-| Transitable con desvíos | 12 426 |
+| Transitable con desvíos | 12 427 |
 | No transitable por conflictos sociales | 11 143 |
-| Transitable con precaución | 9 657 |
-| Restricción vehicular | 5 873 |
+| Transitable con precaución | 9 669 |
+| Restricción vehicular | 5 875 |
 | No transitable, tráfico cerrado | 2 655 |
 | Restricción vehicular especial | 1 500 |
 | Obstrucción por trabajos de limpieza | 164 |
