@@ -329,3 +329,16 @@ El certificado TLS de la fuente venció el 15 de noviembre de 2026. Mientras la 
 Para que el workflow funcione, agregue el secreto `GEMINI_API_KEY` en la configuración del repositorio.
 
 Los datos del 7 al 15 de agosto de 2020 tienen una `fecha_fin` incorrecta por un error de código. Están en [el historial de git](https://github.com/mauforonda/transitabilidad-bolivia/blob/be4ede4baf0301c87395b3716d29eabbe9f334ce/update/20200807_20200815.csv).
+
+## Licencia y cómo citar
+
+- **Datos y documentación**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (véase [`LICENSE`](LICENSE)). Los registros originales provienen de la Agencia Boliviana de Caminos (ABC).
+- **Código**: [MIT](LICENSE).
+
+Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada en [GitHub Releases](https://github.com/mauforonda/transitabilidad-bolivia/releases) y se archiva en Zenodo con un DOI permanente. Cada versión contiene la serie histórica completa acumulada desde agosto de 2020 hasta el cierre de ese trimestre.
+
+Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
+
+Ejemplo (APA):
+
+> Foronda, M. (2026). *Transitabilidad en carreteras de Bolivia* (Versión 2026-Q3) [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX

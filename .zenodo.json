@@ -1,0 +1,31 @@
+{
+  "title": "Transitabilidad en carreteras de Bolivia",
+  "description": "Histórico de los eventos de transitabilidad en carreteras de Bolivia publicados por la Agencia Boliviana de Caminos (ABC) desde agosto de 2020: bloqueos por conflictos sociales, derrumbes, restricciones vehiculares, obras y otros. Incluye la tabla completa (data.csv), el esquema y advertencias de uso (datapackage.json) y documentación de consulta (readme.md).",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Foronda, Mauricio"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": [
+    "Bolivia",
+    "transitabilidad",
+    "carreteras",
+    "bloqueos",
+    "conflictos sociales",
+    "Agencia Boliviana de Caminos",
+    "ABC",
+    "roadblocks",
+    "social conflict"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://transitabilidad.abc.gob.bo",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

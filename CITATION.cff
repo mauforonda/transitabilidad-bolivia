@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+title: "Transitabilidad en carreteras de Bolivia"
+message: "Si utiliza esta base de datos, cite la versión congelada publicada en Zenodo."
+authors:
+  - family-names: Foronda
+    given-names: Mauricio
+repository-code: "https://github.com/mauforonda/transitabilidad-bolivia"
+url: "https://github.com/mauforonda/transitabilidad-bolivia"
+license: CC-BY-4.0
+keywords:
+  - Bolivia
+  - transitabilidad
+  - carreteras
+  - bloqueos
+  - conflictos sociales
+  - ABC
+  - roadblocks
+  - social conflict
