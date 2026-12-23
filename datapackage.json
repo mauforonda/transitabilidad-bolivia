@@ -1,6 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "transitabilidad_bolivia",
+  "id": "https://doi.org/10.5281/zenodo.25572829",
   "title": "Transitabilidad en carreteras de Bolivia",
   "description": "Histórico de los eventos de transitabilidad que publica la Agencia Boliviana de Caminos (ABC): bloqueos por conflictos sociales, derrumbes, restricciones vehiculares, obras y otros. Un script consulta la API pública de la ABC cada dos horas y agrega los eventos nuevos y la fecha en que dejan de aparecer. Sirve, por ejemplo, como indicador de conflictividad territorial medida como bloqueo de carreteras.",
   "homepage": "https://github.com/mauforonda/transitabilidad-bolivia",

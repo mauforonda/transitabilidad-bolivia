@@ -1,5 +1,7 @@
 # Transitabilidad en carreteras de Bolivia
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25572829.svg)](https://doi.org/10.5281/zenodo.25572829)
+
 Este repositorio guarda el histórico de los eventos de transitabilidad que publica la [Agencia Boliviana de Caminos (ABC)](https://transitabilidad.abc.gob.bo). Una [GitHub Action](.github/workflows/actualizar.yml) consulta la fuente cada dos horas y agrega los cambios a una sola tabla, [`data.csv`](data.csv). El archivo [`datapackage.json`](datapackage.json) describe cada campo y las precauciones de uso.
 
 ## Qué es
@@ -335,10 +337,10 @@ Los datos del 7 al 15 de agosto de 2020 tienen una `fecha_fin` incorrecta por un
 - **Datos y documentación**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (véase [`LICENSE`](LICENSE)). Los registros originales provienen de la Agencia Boliviana de Caminos (ABC).
 - **Código**: [MIT](LICENSE).
 
-Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada en [GitHub Releases](https://github.com/mauforonda/transitabilidad-bolivia/releases) y se archiva en Zenodo con un DOI permanente. Cada versión contiene la serie histórica completa acumulada desde agosto de 2020 hasta el cierre de ese trimestre.
+Al cierre de cada trimestre (`YYYY-Q1` a `YYYY-Q4`) se publica una versión congelada en [GitHub Releases](https://github.com/mauforonda/transitabilidad-bolivia/releases) y se archiva en [Zenodo](https://doi.org/10.5281/zenodo.25572829) con un DOI permanente. Cada versión contiene la serie histórica completa acumulada desde agosto de 2020 hasta el cierre de ese trimestre.
 
-Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
+El DOI general del proyecto (que siempre apunta a la última versión) es [`10.5281/zenodo.25572829`](https://doi.org/10.5281/zenodo.25572829). Para citar esta base de datos en un estudio académico, utilice el **DOI de la versión específica** empleada (disponible en la ficha de Zenodo) en lugar de un commit suelto. Los metadatos de citación también están en [`CITATION.cff`](CITATION.cff).
 
 Ejemplo (APA):
 
-> Foronda, M. (2026). *Transitabilidad en carreteras de Bolivia* (Versión 2026-Q3) [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Foronda, M. (2026). *Transitabilidad en carreteras de Bolivia* [Base de datos]. Zenodo. https://doi.org/10.5281/zenodo.25572829

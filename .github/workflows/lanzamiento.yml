@@ -75,7 +75,7 @@ jobs:
 
           - **Datos y documentación**: CC BY 4.0 ([`LICENSE`](LICENSE)).
           - **Código**: MIT ([`LICENSE`](LICENSE)).
-          - Para citas académicas, utilice el DOI asignado por Zenodo a esta versión (`{version}`).
+          - Para citas académicas, utilice el DOI asignado por Zenodo a esta versión (`{version}`). Todas las versiones se agrupan bajo el Concept DOI [`10.5281/zenodo.25572829`](https://doi.org/10.5281/zenodo.25572829).
           """
           notas = "\n".join(line.lstrip() if line.startswith("          ") else line for line in notas.splitlines()) + "\n"
           Path("release_notes.md").write_text(notas, encoding="utf-8")
