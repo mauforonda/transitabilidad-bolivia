@@ -196,8 +196,8 @@
           "longitud"
         ]
       },
-      "bytes": 16723961,
-      "hash": "sha256:291825fbe824b660e63363471c39405bd1fc530272c830e7066530bd82718e4b",
+      "bytes": 16724018,
+      "hash": "sha256:ce8a01443354e6f5cce782fdf26b2e15d6dbfc17b3accbdac23aa105abf7e1f2",
       "rows": 43641
     }
   ],
@@ -306,10 +306,10 @@
     }
   ],
   "cifras_citadas_al": "2026-11-17",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "cobertura": {
     "filas": 43641,
-    "filas_abiertas": 19,
+    "filas_abiertas": 16,
     "filas_por_estado": {
       "b - transitable con precaución": 9847,
       "c - transitable con desvios": 12435,
@@ -332,8 +332,8 @@
       },
       "fecha_fin": {
         "desde": "2020-08-16",
-        "hasta": "2026-12-31",
-        "filas_con_dato": 43622
+        "hasta": "2027-01-01",
+        "filas_con_dato": 43625
       }
     }
   }
