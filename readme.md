@@ -18,12 +18,12 @@ En este readme, un **conflicto** es un evento con el estado "no transitable por 
 
 <!-- cobertura:inicio -->
 
-Cifras al 1 de enero de 2027. Se actualizan en cada corrida.
+Cifras al 2 de enero de 2027. Se actualizan en cada corrida.
 
 | Dato | Valor |
 |---|---|
 | Inicio de la serie | 15 de agosto de 2020 |
-| Filas | 43 661 |
+| Filas | 43 663 |
 
 Filas por estado:
 
@@ -31,7 +31,7 @@ Filas por estado:
 |---|---|
 | Transitable con desvíos | 12 435 |
 | No transitable por conflictos sociales | 11 143 |
-| Transitable con precaución | 9 864 |
+| Transitable con precaución | 9 866 |
 | Restricción vehicular | 5 885 |
 | No transitable, tráfico cerrado | 2 670 |
 | Restricción vehicular especial | 1 500 |
@@ -43,7 +43,7 @@ Conflictos:
 |---|---|
 | Filas de conflicto | 11 143 |
 | Episodios de conflicto | 2 624 |
-| Días con al menos un episodio activo | 53 % |
+| Días con al menos un episodio activo | 52 % |
 | Máximo de episodios activos al mismo tiempo | 97 (1 de agosto de 2024) |
 
 Duración de un episodio de conflicto:
@@ -66,7 +66,7 @@ Episodios de conflicto por año en que empiezan:
 | 2025 | 262 |
 | 2026 | 537 |
 
-El año 2020 cuenta desde agosto y el año 2026 cuenta hasta el 1 de enero. El mes con más episodios nuevos es mayo de 2026 (252).
+El año 2020 cuenta desde agosto y el año 2026 cuenta hasta el 2 de enero. El mes con más episodios nuevos es mayo de 2026 (252).
 
 <!-- cobertura:fin -->
 
